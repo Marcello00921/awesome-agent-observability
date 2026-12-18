@@ -153,6 +153,7 @@ Telemetry, usage, and cost analysis for CLI coding agents such as Claude Code, C
 - [punchtape](https://github.com/neurophant/punchtape) - Runs the declared checks against a coding agent's work itself and records a checksummed finish in a local task journal only when all of them pass.
 - [agent-runtime-integrity-bench](https://github.com/tonydzi/agent-runtime-integrity-bench) - Breaks the four session-memory backends of the openai-agents SDK on purpose (redelivered batches, 200 concurrent appends, close and write-after-close races) and reports pass or fail per check as dated JSON, offline and without an API key; MIT.
 - [agent-inspect](https://github.com/rajudandigam/agent-inspect) - Checks tool use in recorded TypeScript agent runs and reports failures to CI.
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of recorded OpenTelemetry agent traces in pytest and CI, covering tool calls, approvals and reply claims, with no LLM judge.
 
 ## Agent and harness benchmarks
 
